@@ -1,4 +1,4 @@
-# Final Project – Comprehensive MIS-310 Application
+# Final Project – Comprehensive Application
 
 ## Overview
 This final project integrates multiple Python concepts from MIS-310, including:

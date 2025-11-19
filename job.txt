@@ -1,0 +1,9 @@
+Business Analyst – HR Analytics
+
+Responsibilities:
+- Build reports and dashboards for SLA, CSAT, and case metrics
+- Analyze data in Python and SQL; create repeatable ETL pipelines
+- Communicate insights to stakeholders; document processes
+
+Required Skills:
+Python, pandas, SQL, Tableau or Power BI, Excel, stakeholder communication, reporting, data quality

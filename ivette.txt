@@ -1,0 +1,1 @@
+Experience building HR dashboards with Python (pandas) and SQL. Created weekly SLA and CSAT reports and automated ETL jobs. Comfortable with Tableau and Excel. Strong stakeholder communication and documentation habits.
